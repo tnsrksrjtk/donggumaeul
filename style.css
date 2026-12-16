@@ -176,7 +176,7 @@ blockquote{
 .steps li{display:flex;gap:12px;padding:9px 0;line-height:1.65}
 .steps span{flex:none;font-size:9.5px;letter-spacing:.16em;color:var(--terra);padding-top:4px}
 .note{font-size:12px;font-weight:300;color:var(--ink-soft);margin:0;line-height:1.8}
-.facts{margin:0;font-size:12.5px}
+.facts{margin:22px 0 0;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px}
 .facts div{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:1px dashed rgba(203,185,157,.6)}
 .facts div:last-child{border-bottom:0}
 .facts dt{color:var(--gray);font-size:11px;letter-spacing:.1em}
