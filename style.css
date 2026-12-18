@@ -186,19 +186,29 @@ blockquote{
 .contact{text-align:center;padding-bottom:clamp(64px,9vw,120px)}
 .contact h2{margin-bottom:16px}
 .contact-lead{color:var(--ink-soft);font-weight:300;font-size:14.5px;max-width:52ch;margin:0 auto 34px}
-.mail{
-  font-family:var(--serif);
-  font-size:clamp(20px,3vw,34px);
-  text-decoration:none;
-  color:var(--ink);
-  border-bottom:1px solid rgba(191,122,84,.55);
-  padding-bottom:4px;
-  transition:.25s;
+.link-list{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:clamp(12px,1.6vw,20px);
+  max-width:920px;
+  margin:0 auto;
 }
-.mail:hover{color:var(--terra);border-color:var(--terra)}
-.contact-links{margin-top:30px;font-size:12.5px;letter-spacing:.04em}
-.contact-links a{color:var(--gray);text-decoration:none}
-.contact-links a:hover{color:var(--terra)}
+.link-card{
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+  padding:24px 20px;
+  background:var(--paper);
+  border:1px solid var(--line);
+  text-decoration:none;
+  text-align:left;
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+}
+.link-card:hover{transform:translateY(-3px);box-shadow:0 18px 34px -26px rgba(70,50,30,.55);border-color:#d4c3a6}
+.link-k{font-size:9.5px;letter-spacing:.24em;color:var(--terra);text-transform:uppercase}
+.link-name{font-family:var(--serif);font-size:19px;line-height:1.4;color:var(--ink)}
+.link-desc{font-size:11.5px;font-weight:300;color:var(--gray)}
+.contact-note{margin-top:26px;font-size:11.5px;color:var(--gray)}
 
 /* ------------------------------------------------------------------ footer */
 .foot{
@@ -238,6 +248,9 @@ blockquote{
   .hero{grid-template-columns:1fr}
   .hero-art{aspect-ratio:1/1;max-width:560px}
   .studio-grid{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  .link-list{grid-template-columns:1fr}
 }
 @media (max-width:620px){
   .menu{display:none}
